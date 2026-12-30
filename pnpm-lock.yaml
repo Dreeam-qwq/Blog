@@ -37,13 +37,13 @@ importers:
         version: 3.0.0
       hexo-theme-fluid:
         specifier: ^1.9.9
-        version: 1.9.9(nunjucks@3.2.4(chokidar@3.6.0))
+        version: 1.9.9(nunjucks@3.2.5(chokidar@3.6.0))
       hexo-theme-landscape:
         specifier: ^1.1.0
         version: 1.1.0
       nunjucks:
-        specifier: ^3.2.4
-        version: 3.2.4(chokidar@3.6.0)
+        specifier: ^3.2.5
+        version: 3.2.5(chokidar@3.6.0)
 
 packages:
 
@@ -675,9 +675,8 @@ packages:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
     engines: {node: '>=0.10.0'}
 
-  nunjucks@3.2.4:
-    resolution: {integrity: sha512-26XRV6BhkgK0VOxfbU5cQI+ICFUtMLixv1noZn1tGU38kQH5A5nmmbk/O45xdyBhD1esk47nKrY0mvQpZIhRjQ==}
-    engines: {node: '>= 6.9.0'}
+  nunjucks@3.2.5:
+    resolution: {integrity: sha512-VdLtjCagwDbB+oefi2YJr66sEwMsYIsamnNivhg2W7ZsIYh2K4XHe/Og7RFJDORvZ7p6fZMuJ0XEz1hD8CwwMw==}
     hasBin: true
     peerDependencies:
       chokidar: ^3.3.0
@@ -1379,9 +1378,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hexo-theme-fluid@1.9.9(nunjucks@3.2.4(chokidar@3.6.0)):
+  hexo-theme-fluid@1.9.9(nunjucks@3.2.5(chokidar@3.6.0)):
     dependencies:
-      nunjucks: 3.2.4(chokidar@3.6.0)
+      nunjucks: 3.2.5(chokidar@3.6.0)
 
   hexo-theme-landscape@1.1.0: {}
 
@@ -1423,7 +1422,7 @@ snapshots:
       moize: 6.1.7
       moment: 2.30.1
       moment-timezone: 0.5.48
-      nunjucks: 3.2.4(chokidar@3.6.0)
+      nunjucks: 3.2.5(chokidar@3.6.0)
       picocolors: 1.1.1
       pretty-hrtime: 1.0.3
       strip-ansi: 7.2.0
@@ -1640,7 +1639,7 @@ snapshots:
 
   normalize-path@3.0.0: {}
 
-  nunjucks@3.2.4(chokidar@3.6.0):
+  nunjucks@3.2.5(chokidar@3.6.0):
     dependencies:
       a-sync-waterfall: 1.0.1
       asap: 2.0.6
